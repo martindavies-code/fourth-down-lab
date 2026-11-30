@@ -3901,6 +3901,27 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_12_LV_CLE",
+    "play_id": 936,
+    "week": 12,
+    "posteam": "LV",
+    "defteam": "CLE",
+    "qtr": 2,
+    "ydstogo": 3.0,
+    "yardline_100": 33.0,
+    "desc": "(13:47) (Field Goal formation) PENALTY on LV-71-D.Glaze, False Start, 5 yards, enforced at CLE 33 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 965,
+      "next_down": 4,
+      "next_ydstogo": 8.0,
+      "next_play_type": "punt",
+      "next_desc": "(13:40) 6-A.Cole punts 32 yards to CLE 6, Center-47-A.Ward, fair catch by 1-K.Concepcion."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_12_NO_CIN",
     "play_id": 2125,
     "week": 12,
