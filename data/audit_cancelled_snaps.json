@@ -3776,6 +3776,69 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_12_ATL_MIN",
+    "play_id": 1231,
+    "week": 12,
+    "posteam": "ATL",
+    "defteam": "MIN",
+    "qtr": 2,
+    "ydstogo": 2.0,
+    "yardline_100": 50.0,
+    "desc": "(9:06) (Shotgun) PENALTY on ATL, Delay of Game, 5 yards, enforced at 50 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1255,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "punt",
+      "next_desc": "(8:54) 16-J.Bailey punts 55 yards to end zone, Center-49-L.McCullough, Touchback."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_ATL_MIN",
+    "play_id": 3792,
+    "week": 12,
+    "posteam": "ATL",
+    "defteam": "MIN",
+    "qtr": 4,
+    "ydstogo": 15.0,
+    "yardline_100": 47.0,
+    "desc": "(3:59) (Shotgun) PENALTY on ATL, Delay of Game, 5 yards, enforced at MIN 47 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3816,
+      "next_down": 4,
+      "next_ydstogo": 20.0,
+      "next_play_type": "pass",
+      "next_desc": "(3:59) (Shotgun) 9-M.Penix pass deep middle intended for 5-D.London INTERCEPTED by 23-J.Pierre at MIN 7. 23-J.Pierre to MIN 7 for no gain (5-D.London). The penalty was assisted by replay."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_DEN_PIT",
+    "play_id": 1071,
+    "week": 12,
+    "posteam": "DEN",
+    "defteam": "PIT",
+    "qtr": 2,
+    "ydstogo": 17.0,
+    "yardline_100": 36.0,
+    "desc": "(11:35) (Punt formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at PIT 36 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1095,
+      "next_down": 4,
+      "next_ydstogo": 22.0,
+      "next_play_type": "punt",
+      "next_desc": "(11:22) 16-J.Crawshaw punts 40 yards to PIT 1, Center-48-M.Fraboni, out of bounds."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_12_GB_LA",
     "play_id": 1849,
     "week": 12,
@@ -3838,6 +3901,89 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_12_NO_CIN",
+    "play_id": 2125,
+    "week": 12,
+    "posteam": "NO",
+    "defteam": "CIN",
+    "qtr": 3,
+    "ydstogo": 2.0,
+    "yardline_100": 31.0,
+    "desc": "(10:01) (Shotgun) 2-S.Rattler pass incomplete deep right to 30-A.Estime (49-B.Carter). PENALTY on CIN-49-B.Carter, Defensive Pass Interference, 19 yards, enforced at CIN 31 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 2159,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(9:52) 3-T.Etienne right guard to CIN 1 for 11 yards (6-B.Cook)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_NO_CIN",
+    "play_id": 2594,
+    "week": 12,
+    "posteam": "CIN",
+    "defteam": "NO",
+    "qtr": 3,
+    "ydstogo": 1.0,
+    "yardline_100": 8.0,
+    "desc": "(:53) (Shotgun) 69-J.Bayer reported in as eligible. PENALTY on CIN-69-J.Bayer, False Start, 5 yards, enforced at NO 8 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2620,
+      "next_down": 4,
+      "next_ydstogo": 6.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(:36) 2-E.McPherson 31 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_NYJ_MIA",
+    "play_id": 3551,
+    "week": 12,
+    "posteam": "NYJ",
+    "defteam": "MIA",
+    "qtr": 4,
+    "ydstogo": 6.0,
+    "yardline_100": 7.0,
+    "desc": "(14:11) (Field Goal formation) PENALTY on NYJ-96-J.Heflin, False Start, 5 yards, enforced at MIA 7 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3582,
+      "next_down": 4,
+      "next_ydstogo": 11.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(14:11) 19-J.Sanders 30 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_NYJ_MIA",
+    "play_id": 3983,
+    "week": 12,
+    "posteam": "NYJ",
+    "defteam": "MIA",
+    "qtr": 4,
+    "ydstogo": 1.0,
+    "yardline_100": 5.0,
+    "desc": "(6:13) (Run formation) PENALTY on NYJ, Delay of Game, 5 yards, enforced at MIA 5 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 4007,
+      "next_down": 4,
+      "next_ydstogo": 6.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(6:13) 19-J.Sanders 28 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_12_PHI_DAL",
     "play_id": 3312,
     "week": 12,
@@ -3855,6 +4001,27 @@
       "next_ydstogo": 6.0,
       "next_play_type": "punt",
       "next_desc": "(13:53) 5-B.Anger punt is BLOCKED by 95-T.Robinson, Center-44-T.Sieg, RECOVERED by PHI-23-K.Moore at DAL 3. 23-K.Moore for 3 yards, TOUCHDOWN."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "play_id": 1536,
+    "week": 12,
+    "posteam": "SF",
+    "defteam": "SEA",
+    "qtr": 2,
+    "ydstogo": 8.0,
+    "yardline_100": 44.0,
+    "desc": "(6:02) 15-C.Waitman punts 36 yards to SEA 8, Center-46-J.Weeks, fair catch by 22-R.Shaheed. PENALTY on SEA-85-I.Charles, Running Into the Kicker, 4 yards, enforced at SEA 44 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1567,
+      "next_down": 4,
+      "next_ydstogo": 4.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(5:55) 18-E.Pineiro 58 yard field goal is No Good, Short, Center-46-J.Weeks, Holder-15-C.Waitman."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
   }
