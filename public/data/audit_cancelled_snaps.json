@@ -3818,6 +3818,26 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_12_CAR_TB",
+    "play_id": 577,
+    "week": 12,
+    "posteam": "CAR",
+    "defteam": "TB",
+    "qtr": 1,
+    "ydstogo": 14.0,
+    "yardline_100": 14.0,
+    "desc": "(4:22) 10-R.Fitzgerald 32 yard field goal is GOOD, NULLIFIED by Penalty, Center-44-J.Jansen, Holder-6-S.Martin. PENALTY on TB-92-E.Simmons, Unnecessary Roughness, 7 yards, enforced at TB 14 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 608,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(4:19) (Shotgun) 30-C.Hubbard right guard to TB 7 for no gain (0-Y.Diaby)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_12_DEN_PIT",
     "play_id": 1071,
     "week": 12,
