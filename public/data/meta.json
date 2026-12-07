@@ -16,21 +16,21 @@
     12,
     13
   ],
-  "data_as_of": "2026-12-07 03:51 UTC",
+  "data_as_of": "2026-12-07 21:17 UTC",
   "model_version": "sportsdataverse-nfl-0.1.4 (nfl4th port)",
   "source": "nflverse play_by_play_2026.parquet",
   "licence_data": "CC-BY 4.0 (nflverse)",
   "licence_model": "MIT (nfl4th / Ben Baldwin, sportsdataverse / Saiem Gilani)",
   "counts": {
-    "total_fourth_down_rows": 2948,
+    "total_fourth_down_rows": 2959,
     "cancelled_snaps": 206,
     "cancelled_replayed": 156,
     "cancelled_not_replayed": 50,
-    "executed_snaps": 2741,
+    "executed_snaps": 2752,
     "excluded_snaps": 1,
-    "decisions_scored": 2741,
+    "decisions_scored": 2752,
     "teams": 32,
-    "games": 191
+    "games": 192
   },
   "excluded_snaps": [
     {
