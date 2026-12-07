@@ -4067,6 +4067,153 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_13_CAR_MIN",
+    "play_id": 448,
+    "week": 13,
+    "posteam": "CAR",
+    "defteam": "MIN",
+    "qtr": 1,
+    "ydstogo": 13.0,
+    "yardline_100": 61.0,
+    "desc": "(6:58) 6-S.Martin punts 52 yards to MIN 9, Center-44-J.Jansen, fair catch by 13-T.Felton. PENALTY on CAR-87-B.Tremayne, Illegal Shift, 5 yards, enforced at CAR 39 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 479,
+      "next_down": 4,
+      "next_ydstogo": 18.0,
+      "next_play_type": "punt",
+      "next_desc": "(6:51) 6-S.Martin punts 57 yards to MIN 9, Center-44-J.Jansen. 13-T.Felton pushed ob at MIN 9 for no gain (87-B.Tremayne)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_CAR_MIN",
+    "play_id": 1613,
+    "week": 13,
+    "posteam": "CAR",
+    "defteam": "MIN",
+    "qtr": 2,
+    "ydstogo": 7.0,
+    "yardline_100": 42.0,
+    "desc": "(4:29) (Punt formation) Penalty on CAR-87-B.Tremayne, False Start, declined.",
+    "penalty": false,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1679,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "punt",
+      "next_desc": "(4:29) 6-S.Martin punts 33 yards to MIN 9, Center-44-J.Jansen, fair catch by 13-T.Felton."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_CIN_CLE",
+    "play_id": 2822,
+    "week": 13,
+    "posteam": "CIN",
+    "defteam": "CLE",
+    "qtr": 3,
+    "ydstogo": 7.0,
+    "yardline_100": 38.0,
+    "desc": "(7:39) (Field Goal formation) PENALTY on CIN, Delay of Game, 5 yards, enforced at CLE 38 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2852,
+      "next_down": 4,
+      "next_ydstogo": 12.0,
+      "next_play_type": "punt",
+      "next_desc": "(7:39) 8-R.Rehkow punts 34 yards to CLE 9, Center-46-W.Wagner, fair catch by 1-K.Concepcion."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_DET_ATL",
+    "play_id": 1324,
+    "week": 13,
+    "posteam": "DET",
+    "defteam": "ATL",
+    "qtr": 2,
+    "ydstogo": 1.0,
+    "yardline_100": 51.0,
+    "desc": "(9:46) (Run formation) PENALTY on DET-73-C.Mahogany, False Start, 4 yards, enforced at DET 49 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1348,
+      "next_down": 4,
+      "next_ydstogo": 5.0,
+      "next_play_type": "punt",
+      "next_desc": "(9:42) 3-J.Fox punts 38 yards to ATL 17, Center-49-H.Hatten, fair catch by 14-O.Zaccheaus."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_DET_ATL",
+    "play_id": 1571,
+    "week": 13,
+    "posteam": "DET",
+    "defteam": "ATL",
+    "qtr": 2,
+    "ydstogo": 3.0,
+    "yardline_100": 51.0,
+    "desc": "(6:55) (Run formation) PENALTY on DET, Delay of Game, 5 yards, enforced at DET 49 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1595,
+      "next_down": 4,
+      "next_ydstogo": 8.0,
+      "next_play_type": "punt",
+      "next_desc": "(6:44) 3-J.Fox punts 44 yards to ATL 12, Center-49-H.Hatten. 14-O.Zaccheaus to ATL 16 for 4 yards (25-J.Saylors)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_GB_NO",
+    "play_id": 3707,
+    "week": 13,
+    "posteam": "GB",
+    "defteam": "NO",
+    "qtr": 4,
+    "ydstogo": 5.0,
+    "yardline_100": 66.0,
+    "desc": "(8:24) 19-D.Whelan punts 57 yards to NO 9, Center-42-M.Orzech, fair catch by 38-J.Price. PENALTY on GB-27-K.Oladapo, Ineligible Downfield Kick, 5 yards, enforced at GB 34 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3738,
+      "next_down": 4,
+      "next_ydstogo": 10.0,
+      "next_play_type": "no_play",
+      "next_desc": "(8:16) 19-D.Whelan punts 57 yards to NO 14, Center-42-M.Orzech, fair catch by 38-J.Price. PENALTY on GB-59-T.Hopper, Illegal Formation, 5 yards, enforced at GB 29 - No Play."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_GB_NO",
+    "play_id": 3738,
+    "week": 13,
+    "posteam": "GB",
+    "defteam": "NO",
+    "qtr": 4,
+    "ydstogo": 10.0,
+    "yardline_100": 71.0,
+    "desc": "(8:16) 19-D.Whelan punts 57 yards to NO 14, Center-42-M.Orzech, fair catch by 38-J.Price. PENALTY on GB-59-T.Hopper, Illegal Formation, 5 yards, enforced at GB 29 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3769,
+      "next_down": 4,
+      "next_ydstogo": 15.0,
+      "next_play_type": "punt",
+      "next_desc": "(8:08) 19-D.Whelan punts 55 yards to NO 21, Center-42-M.Orzech. 38-J.Price to NO 30 for 9 yards (31-N.Niemann; 54-K.Welch). PENALTY on GB-36-K.Hadden, Player Out of Bounds on Kick, 5 yards, enforced at NO 30."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_13_KC_LA",
     "play_id": 3159,
     "week": 13,
@@ -4084,6 +4231,47 @@
       "next_ydstogo": 12.0,
       "next_play_type": "punt",
       "next_desc": "(:31) 42-E.Evans punts 48 yards to KC 15, Center-49-J.Cardona. 12-J.Downs to KC 20 for 5 yards (5-K.Kinchens)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_MIA_DEN",
+    "play_id": 1492,
+    "week": 13,
+    "posteam": "MIA",
+    "defteam": "DEN",
+    "qtr": 2,
+    "ydstogo": 9.0,
+    "yardline_100": 42.0,
+    "desc": "(7:28) (Shotgun) PENALTY on MIA, Delay of Game, 5 yards, enforced at DEN 42 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 1504,
+      "next_down": null,
+      "next_play_type": "no_play",
+      "next_desc": "Timeout #1 by DEN at 07:28."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_13_SF_NYG",
+    "play_id": 3231,
+    "week": 13,
+    "posteam": "NYG",
+    "defteam": "SF",
+    "qtr": 3,
+    "ydstogo": 17.0,
+    "yardline_100": 78.0,
+    "desc": "(2:32) (Punt formation) PENALTY on NYG-46-Z.Barnes, False Start, 5 yards, enforced at NYG 22 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3300,
+      "next_down": 4,
+      "next_ydstogo": 22.0,
+      "next_play_type": "punt",
+      "next_desc": "(2:32) 15-J.Stout punts 56 yards to SF 27, Center-58-B.Mann. 4-J.Cowing to SF 34 for 7 yards (12-C.Hood)."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
   }
