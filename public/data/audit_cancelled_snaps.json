@@ -4130,6 +4130,27 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_13_DAL_SEA",
+    "play_id": 1705,
+    "week": 13,
+    "posteam": "SEA",
+    "defteam": "DAL",
+    "qtr": 2,
+    "ydstogo": 1.0,
+    "yardline_100": 1.0,
+    "desc": "(4:29) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 1 for no gain (7-R.Gary). DAL-91-O.Ogbonnia was injured during the play. PENALTY on DAL-90-J.Bullard, Defensive Offside, 0 yards, enforced at DAL 1 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1744,
+      "next_down": 4,
+      "next_ydstogo": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(4:12) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner left guard for 1 yard, TOUCHDOWN."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_13_DET_ATL",
     "play_id": 1324,
     "week": 13,

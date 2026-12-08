@@ -540,6 +540,138 @@
     "away_wp_lost_pp": 5.0
   },
   {
+    "game_id": "2026_13_DAL_SEA",
+    "season": 2026,
+    "week": 13,
+    "home_team": "SEA",
+    "away_team": "DAL",
+    "decisions_count": 10,
+    "decisions": [
+      {
+        "play_id": 712,
+        "qtr": 1,
+        "posteam": "DAL",
+        "ydstogo": 1.0,
+        "yardline_100": 11.0,
+        "actual_choice": "field_goal",
+        "cost_pp": 5.452967598914771,
+        "verdict_label": "Model strongly preferred another option",
+        "quadrant": "Against Model & Succeeded",
+        "tier": "clear_go"
+      },
+      {
+        "play_id": 1156,
+        "qtr": 2,
+        "posteam": "DAL",
+        "ydstogo": 3.0,
+        "yardline_100": 71.0,
+        "actual_choice": "punt",
+        "cost_pp": 1.5361418335612638,
+        "verdict_label": "Model leaned the other way",
+        "quadrant": "Against Model & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 1744,
+        "qtr": 2,
+        "posteam": "SEA",
+        "ydstogo": 1.0,
+        "yardline_100": 1.0,
+        "actual_choice": "go",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 1894,
+        "qtr": 2,
+        "posteam": "DAL",
+        "ydstogo": 9.0,
+        "yardline_100": 71.0,
+        "actual_choice": "punt",
+        "cost_pp": 0.10906963683332896,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 2298,
+        "qtr": 2,
+        "posteam": "SEA",
+        "ydstogo": 1.0,
+        "yardline_100": 1.0,
+        "actual_choice": "field_goal",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 2559,
+        "qtr": 3,
+        "posteam": "SEA",
+        "ydstogo": 6.0,
+        "yardline_100": 46.0,
+        "actual_choice": "punt",
+        "cost_pp": 0.1119180639181927,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 2927,
+        "qtr": 3,
+        "posteam": "DAL",
+        "ydstogo": 3.0,
+        "yardline_100": 25.0,
+        "actual_choice": "go",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 3249,
+        "qtr": 4,
+        "posteam": "SEA",
+        "ydstogo": 1.0,
+        "yardline_100": 18.0,
+        "actual_choice": "field_goal",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 3435,
+        "qtr": 4,
+        "posteam": "DAL",
+        "ydstogo": 2.0,
+        "yardline_100": 50.0,
+        "actual_choice": "go",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      },
+      {
+        "play_id": 3581,
+        "qtr": 4,
+        "posteam": "SEA",
+        "ydstogo": 4.0,
+        "yardline_100": 24.0,
+        "actual_choice": "field_goal",
+        "cost_pp": 0.0,
+        "verdict_label": "Reasonable",
+        "quadrant": "Consistent & Succeeded",
+        "tier": "genuine"
+      }
+    ],
+    "home_wp_lost_pp": 0.1,
+    "away_wp_lost_pp": 7.1
+  },
+  {
     "game_id": "2026_13_DET_ATL",
     "season": 2026,
     "week": 13,
