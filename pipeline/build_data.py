@@ -13,6 +13,8 @@ import subprocess
 import urllib.parse
 import urllib.request
 from datetime import UTC, datetime
+from importlib.metadata import PackageNotFoundError
+from importlib.metadata import version as _pkg_version
 from pathlib import Path
 from typing import Any
 
@@ -26,6 +28,16 @@ from model_engine import (
 from sportsdataverse.nfl.nfl_fourth_down import get_4th_down_probs  # type: ignore[import-untyped]
 
 PBP_URL = "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet"
+
+def _sdv_version() -> str:
+    """Installed sportsdataverse version, so the label tracks upstream model
+    refits instead of going stale (hardcoded 0.1.4 survived the Dec 2026 refit)."""
+    try:
+        return _pkg_version("sportsdataverse")
+    except PackageNotFoundError:
+        return "unknown"
+
+
 CACHE_DIR = Path(__file__).resolve().parent.parent / "scratch"
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "public" / "data"
 
@@ -269,7 +281,7 @@ def build_metadata(
         "season": 2026,
         "weeks": weeks or [1, 2, 3, 4, 5, 6, 7, 8],
         "data_as_of": as_of,
-        "model_version": "sportsdataverse-nfl-0.1.4 (nfl4th port)",
+        "model_version": f"sportsdataverse-nfl-{_sdv_version()} (nfl4th port)",
         "source": "nflverse play_by_play_2026.parquet",
         "licence_data": "CC-BY 4.0 (nflverse)",
         "licence_model": "MIT (nfl4th / Ben Baldwin, sportsdataverse / Saiem Gilani)",
