@@ -4295,5 +4295,316 @@
       "next_desc": "(2:32) 15-J.Stout punts 56 yards to SF 27, Center-58-B.Mann. 4-J.Cowing to SF 34 for 7 yards (12-C.Hood)."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_ATL_CLE",
+    "play_id": 693,
+    "week": 14,
+    "posteam": "CLE",
+    "defteam": "ATL",
+    "qtr": 1,
+    "ydstogo": 1.0,
+    "yardline_100": 44.0,
+    "desc": "(2:33) (Run formation) PENALTY on ATL-54-B.Dorlus, Neutral Zone Infraction, 6 yards, enforced at ATL 44 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 717,
+      "next_down": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(2:20) (Shotgun) 2-S.Sanders pass short right to 1-K.Concepcion pushed ob at ATL 30 for 8 yards (31-X.Watts)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_ATL_CLE",
+    "play_id": 2551,
+    "week": 14,
+    "posteam": "ATL",
+    "defteam": "CLE",
+    "qtr": 3,
+    "ydstogo": 7.0,
+    "yardline_100": 34.0,
+    "desc": "(4:31) (Shotgun) PENALTY on ATL-62-C.Levin, False Start, 5 yards, enforced at CLE 34 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2575,
+      "next_down": 4,
+      "next_ydstogo": 12.0,
+      "next_play_type": "punt",
+      "next_desc": "(4:29) 16-J.Bailey punts 23 yards to CLE 16, Center-49-L.McCullough. 1-K.Concepcion to CLE 14 for -2 yards (22-Y.Abdullah; 89-C.Woerner)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_ATL_CLE",
+    "play_id": 3891,
+    "week": 14,
+    "posteam": "ATL",
+    "defteam": "CLE",
+    "qtr": 4,
+    "ydstogo": 10.0,
+    "yardline_100": 33.0,
+    "desc": "(:54) (Shotgun) PENALTY on ATL, Delay of Game, 5 yards, enforced at CLE 33 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3915,
+      "next_down": 4,
+      "next_ydstogo": 15.0,
+      "next_play_type": "pass",
+      "next_desc": "(:54) (Shotgun) 13-A.Dalton pass incomplete deep middle (9-G.Delpit) [98-A.Huntington]."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_CHI_MIA",
+    "play_id": 833,
+    "week": 14,
+    "posteam": "MIA",
+    "defteam": "CHI",
+    "qtr": 1,
+    "ydstogo": 14.0,
+    "yardline_100": 84.0,
+    "desc": "(3:02) (Punt formation) PENALTY on MIA-89-W.Kacmarek, False Start, 5 yards, enforced at MIA 16 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 857,
+      "next_down": 4,
+      "next_ydstogo": 19.0,
+      "next_play_type": "punt",
+      "next_desc": "(3:02) 31-J.Browning punts 50 yards to CHI 39, Center-46-T.Addington. 14-K.Raymond to CHI 46 for 7 yards (19-K.Louis)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_DEN_NYJ",
+    "play_id": 3825,
+    "week": 14,
+    "posteam": "DEN",
+    "defteam": "NYJ",
+    "qtr": 4,
+    "ydstogo": 4.0,
+    "yardline_100": 75.0,
+    "desc": "(5:46) 16-J.Crawshaw punts 58 yards to NYJ 17, Center-48-M.Fraboni, out of bounds. PENALTY on DEN-46-A.Prentice, Offensive Holding, 10 yards, enforced at DEN 25 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3855,
+      "next_down": 4,
+      "next_ydstogo": 14.0,
+      "next_play_type": "punt",
+      "next_desc": "(5:37) 16-J.Crawshaw punts 65 yards to NYJ 20, Center-48-M.Fraboni. 18-I.Williams to NYJ 35 for 15 yards (47-K.Reid; 51-Q.Robinson)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_HOU_WAS",
+    "play_id": 2265,
+    "week": 14,
+    "posteam": "HOU",
+    "defteam": "WAS",
+    "qtr": 3,
+    "ydstogo": 3.0,
+    "yardline_100": 40.0,
+    "desc": "(9:31) (Shotgun) PENALTY on HOU-63-E.Brown, False Start, 5 yards, enforced at WAS 40 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2289,
+      "next_down": 4,
+      "next_ydstogo": 8.0,
+      "next_play_type": "pass",
+      "next_desc": "(9:31) (Punt formation) 38-K.Kroeger pass short right to 11-T.Smith to WAS 35 for 10 yards (20-Q.Martin)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_KC_CIN",
+    "play_id": 809,
+    "week": 14,
+    "posteam": "CIN",
+    "defteam": "KC",
+    "qtr": 1,
+    "ydstogo": 5.0,
+    "yardline_100": 8.0,
+    "desc": "(2:24) (Field Goal formation) PENALTY on KC-20-N.Williams, Neutral Zone Infraction, 4 yards, enforced at KC 8 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 839,
+      "next_down": 4,
+      "next_ydstogo": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(2:24) (Shotgun) 9-J.Burrow pass incomplete short middle to 5-T.Higgins (20-N.Williams)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_KC_CIN",
+    "play_id": 4316,
+    "week": 14,
+    "posteam": "CIN",
+    "defteam": "KC",
+    "qtr": 4,
+    "ydstogo": 3.0,
+    "yardline_100": 48.0,
+    "desc": "(:21) (Punt formation) ** Injury Update: KC-31-J.Bassa has returned to the game. PENALTY on CIN, Delay of Game, 5 yards, enforced at KC 48 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 4340,
+      "next_down": 4,
+      "next_ydstogo": 8.0,
+      "next_play_type": "punt",
+      "next_desc": "(:21) 8-R.Rehkow punts 43 yards to KC 10, Center-46-W.Wagner. 12-J.Downs to KC 15 for 5 yards (38-D.Ivey). PENALTY on KC-85-A.Armstrong, Offensive Holding, 5 yards, enforced at KC 10."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_LAC_LV",
+    "play_id": 1117,
+    "week": 14,
+    "posteam": "LV",
+    "defteam": "LAC",
+    "qtr": 2,
+    "ydstogo": 1.0,
+    "yardline_100": 25.0,
+    "desc": "(14:19) Direct snap to 87-M.Mayer. 87-M.Mayer up the middle to LAC 24 for 1 yard (99-J.Caldwell; 45-T.Tuipulotu). PENALTY on LAC-52-K.Mack, Defensive Offside, 6 yards, enforced at LAC 25 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 1152,
+      "next_down": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(13:58) 15-F.Mendoza pass incomplete short left."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_LAC_LV",
+    "play_id": 3643,
+    "week": 14,
+    "posteam": "LAC",
+    "defteam": "LV",
+    "qtr": 4,
+    "ydstogo": 15.0,
+    "yardline_100": 42.0,
+    "desc": "(6:53) (Punt formation) PENALTY on LAC, Delay of Game, 5 yards, enforced at LV 42 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3667,
+      "next_down": 4,
+      "next_ydstogo": 20.0,
+      "next_play_type": "punt",
+      "next_desc": "(6:53) 16-J.Scott punts 42 yards to LV 5, Center-47-J.Harris, downed by LAC-84-K.Lambert-Smith."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_LA_SF",
+    "play_id": 919,
+    "week": 14,
+    "posteam": "LA",
+    "defteam": "SF",
+    "qtr": 2,
+    "ydstogo": 4.0,
+    "yardline_100": 6.0,
+    "desc": "(15:00) (Shotgun) PENALTY on LA, Delay of Game, 5 yards, enforced at SF 6 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 943,
+      "next_down": 4,
+      "next_ydstogo": 9.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(15:00) 19-B.McManus 29 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_LA_SF",
+    "play_id": 3532,
+    "week": 14,
+    "posteam": "SF",
+    "defteam": "LA",
+    "qtr": 4,
+    "ydstogo": 5.0,
+    "yardline_100": 41.0,
+    "desc": "(2:00) (Punt formation) PENALTY on SF-22-N.Hobbs, False Start, 5 yards, enforced at LA 41 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3567,
+      "next_down": 4,
+      "next_ydstogo": 10.0,
+      "next_play_type": "punt",
+      "next_desc": "(2:00) 15-C.Waitman punts 42 yards to LA 4, Center-46-J.Weeks, out of bounds."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_NYG_SEA",
+    "play_id": 2631,
+    "week": 14,
+    "posteam": "SEA",
+    "defteam": "NYG",
+    "qtr": 3,
+    "ydstogo": 14.0,
+    "yardline_100": 64.0,
+    "desc": "(6:48) (Punt formation) PENALTY on SEA-44-C.Surratt, False Start, 5 yards, enforced at SEA 36 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2655,
+      "next_down": 4,
+      "next_ydstogo": 19.0,
+      "next_play_type": "punt",
+      "next_desc": "(6:41) 4-M.Dickson punts 44 yards to NYG 25, Center-46-J.Bobenmoyer, fair catch by 80-X.Gipson."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_NYG_SEA",
+    "play_id": 3600,
+    "week": 14,
+    "posteam": "NYG",
+    "defteam": "SEA",
+    "qtr": 4,
+    "ydstogo": 10.0,
+    "yardline_100": 34.0,
+    "desc": "(8:28) (Shotgun) 18-J.McCarthy pass incomplete deep left to 81-J.Hyatt (21-D.Witherspoon) [7-U.Nwosu]. PENALTY on SEA-21-D.Witherspoon, Defensive Pass Interference, 33 yards, enforced at SEA 34 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 3612,
+      "next_down": null,
+      "next_play_type": "no_play",
+      "next_desc": "Timeout #1 by NYG at 08:28."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_14_TEN_DET",
+    "play_id": 203,
+    "week": 14,
+    "posteam": "DET",
+    "defteam": "TEN",
+    "qtr": 1,
+    "ydstogo": 5.0,
+    "yardline_100": 75.0,
+    "desc": "(13:43) (Punt formation) PENALTY on TEN-88-D.Martin-Robinson, Neutral Zone Infraction, 5 yards, enforced at DET 25 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 227,
+      "next_down": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(13:36) 16-J.Goff pass incomplete short right."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
   }
 ]
