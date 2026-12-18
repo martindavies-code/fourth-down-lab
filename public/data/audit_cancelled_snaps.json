@@ -4606,5 +4606,67 @@
       "next_desc": "(13:36) 16-J.Goff pass incomplete short right."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_15_SF_LAC",
+    "play_id": 1702,
+    "week": 15,
+    "posteam": "LAC",
+    "defteam": "SF",
+    "qtr": 2,
+    "ydstogo": 13.0,
+    "yardline_100": 99.0,
+    "desc": "(3:57) (Punt formation) PENALTY on LAC-47-J.Harris, False Start, 0 yards, enforced at LAC 1 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1730,
+      "next_down": 4,
+      "next_ydstogo": 13.0,
+      "next_play_type": "punt",
+      "next_desc": "(3:48) 16-J.Scott punts 41 yards to LAC 42, Center-47-J.Harris. 17-J.Watkins to LAC 48 for -6 yards (84-K.Lambert-Smith)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_15_SF_LAC",
+    "play_id": 2995,
+    "week": 15,
+    "posteam": "SF",
+    "defteam": "LAC",
+    "qtr": 3,
+    "ydstogo": 1.0,
+    "yardline_100": 80.0,
+    "desc": "(5:11) (Punt formation) PENALTY on LAC-50-C.Murphy, Neutral Zone Infraction, 5 yards, enforced at SF 20 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 3023,
+      "next_down": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(4:53) 13-B.Purdy pass incomplete short right to 26-K.Black (52-K.Mack) [52-K.Mack]."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_15_SF_LAC",
+    "play_id": 3883,
+    "week": 15,
+    "posteam": "SF",
+    "defteam": "LAC",
+    "qtr": 4,
+    "ydstogo": 2.0,
+    "yardline_100": 2.0,
+    "desc": "(4:55) (Run formation) PENALTY on SF, Delay of Game, 5 yards, enforced at LAC 2 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3907,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(4:55) 18-E.Pineiro 25 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
   }
 ]
