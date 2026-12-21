@@ -4732,6 +4732,47 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_15_DET_MIN",
+    "play_id": 1024,
+    "week": 15,
+    "posteam": "MIN",
+    "defteam": "DET",
+    "qtr": 2,
+    "ydstogo": 3.0,
+    "yardline_100": 58.0,
+    "desc": "(12:33) (Punt formation) PENALTY on MIN, Delay of Game, 5 yards, enforced at MIN 42 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 1048,
+      "next_down": 4,
+      "next_ydstogo": 8.0,
+      "next_play_type": "punt",
+      "next_desc": "(12:33) 19-B.Thorson punts 63 yards to end zone, Center-42-A.DePaola, Touchback."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_15_DET_MIN",
+    "play_id": 1256,
+    "week": 15,
+    "posteam": "DET",
+    "defteam": "MIN",
+    "qtr": 2,
+    "ydstogo": 11.0,
+    "yardline_100": 81.0,
+    "desc": "(11:28) 3-J.Fox punts 45 yards to MIN 36, Center-49-H.Hatten. 4-M.Price to MIN 38 for 2 yards (17-T.Martin). PENALTY on MIN-14-C.White, Roughing the Kicker, 15 yards, enforced at DET 19 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 1298,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(11:20) 0-J.Gibbs right tackle to DET 38 for 4 yards (44-J.Metellus). ** Injury Update: DET-73-C.Mahogany has returned to the game."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_15_IND_TEN",
     "play_id": 1460,
     "week": 15,
