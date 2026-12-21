@@ -18,21 +18,21 @@
     14,
     15
   ],
-  "data_as_of": "2026-12-18 14:35 UTC",
+  "data_as_of": "2026-12-21 01:40 UTC",
   "model_version": "sportsdataverse-nfl-0.2.0 (nfl4th port)",
   "source": "nflverse play_by_play_2026.parquet",
   "licence_data": "CC-BY 4.0 (nflverse)",
   "licence_model": "MIT (nfl4th / Ben Baldwin, sportsdataverse / Saiem Gilani)",
   "counts": {
-    "total_fourth_down_rows": 3202,
-    "cancelled_snaps": 225,
-    "cancelled_replayed": 170,
-    "cancelled_not_replayed": 55,
-    "executed_snaps": 2976,
-    "excluded_snaps": 1,
-    "decisions_scored": 2976,
+    "total_fourth_down_rows": 3406,
+    "cancelled_snaps": 240,
+    "cancelled_replayed": 182,
+    "cancelled_not_replayed": 58,
+    "executed_snaps": 3164,
+    "excluded_snaps": 2,
+    "decisions_scored": 3164,
     "teams": 32,
-    "games": 209
+    "games": 222
   },
   "excluded_snaps": [
     {
@@ -45,26 +45,37 @@
       "play_type": "qb_kneel",
       "desc": "(:40) 15-P.Mahomes kneels to DEN 18 for -1 yards.",
       "reason": "Victory formation / end-of-game kneel (not a competitive fourth down decision)"
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "play_id": 3875,
+      "week": 15,
+      "posteam": "NYG",
+      "defteam": "CLE",
+      "qtr": 4,
+      "play_type": "qb_kneel",
+      "desc": "(:02) 18-J.McCarthy kneels to CLE 17 for -3 yards.",
+      "reason": "Victory formation / end-of-game kneel (not a competitive fourth down decision)"
     }
   ],
   "made_fgs_negative_wpa_audit": {
-    "count": 251,
+    "count": 265,
     "sample_play_ids": [
-      894,
-      222,
-      4321,
-      1942,
-      565,
-      247,
-      3306,
-      3056,
-      2655,
-      1670,
-      1041,
-      2551,
-      1912,
-      501,
-      3399
+      4297,
+      2270,
+      1164,
+      3712,
+      210,
+      637,
+      1324,
+      1889,
+      776,
+      1007,
+      3599,
+      2170,
+      560,
+      334,
+      894
     ],
     "verdict": "faithful_state_transition",
     "explanation": "Audited raw play-by-play transitions confirm negative realised WPA on made field goals reflects faithful state transitions in the nflverse post-play win probability model (possession change and surrendered touchdown equity), not a perspective or join artefact."
