@@ -130,6 +130,19 @@
     "low_sample_warning": false
   },
   {
+    "team": "PHI",
+    "total_executed": 119,
+    "genuine_count": 95,
+    "toss_up_count": 41,
+    "non_toss_up_genuine": 54,
+    "adherent_count": 37,
+    "adherence_pct": 68.5,
+    "adherence_display": "37 / 54 (68.5%)",
+    "punted_on_clear_go": 1,
+    "total_wp_lost_pp": 43.6,
+    "low_sample_warning": false
+  },
+  {
     "team": "GB",
     "total_executed": 101,
     "genuine_count": 86,
@@ -179,19 +192,6 @@
     "adherence_display": "33 / 50 (66.0%)",
     "punted_on_clear_go": 1,
     "total_wp_lost_pp": 38.5,
-    "low_sample_warning": false
-  },
-  {
-    "team": "PHI",
-    "total_executed": 107,
-    "genuine_count": 88,
-    "toss_up_count": 41,
-    "non_toss_up_genuine": 47,
-    "adherent_count": 31,
-    "adherence_pct": 66.0,
-    "adherence_display": "31 / 47 (66.0%)",
-    "punted_on_clear_go": 1,
-    "total_wp_lost_pp": 42.1,
     "low_sample_warning": false
   },
   {
@@ -286,6 +286,19 @@
     "low_sample_warning": false
   },
   {
+    "team": "HOU",
+    "total_executed": 117,
+    "genuine_count": 101,
+    "toss_up_count": 38,
+    "non_toss_up_genuine": 63,
+    "adherent_count": 38,
+    "adherence_pct": 60.3,
+    "adherence_display": "38 / 63 (60.3%)",
+    "punted_on_clear_go": 8,
+    "total_wp_lost_pp": 91.8,
+    "low_sample_warning": false
+  },
+  {
     "team": "SF",
     "total_executed": 73,
     "genuine_count": 71,
@@ -335,19 +348,6 @@
     "adherence_display": "28 / 48 (58.3%)",
     "punted_on_clear_go": 5,
     "total_wp_lost_pp": 52.5,
-    "low_sample_warning": false
-  },
-  {
-    "team": "HOU",
-    "total_executed": 106,
-    "genuine_count": 91,
-    "toss_up_count": 36,
-    "non_toss_up_genuine": 55,
-    "adherent_count": 32,
-    "adherence_pct": 58.2,
-    "adherence_display": "32 / 55 (58.2%)",
-    "punted_on_clear_go": 8,
-    "total_wp_lost_pp": 88.7,
     "low_sample_warning": false
   },
   {
