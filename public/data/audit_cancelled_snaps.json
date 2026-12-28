@@ -5021,5 +5021,354 @@
       "next_desc": "(4:55) 18-E.Pineiro 25 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_BUF_DEN",
+    "play_id": 2159,
+    "week": 16,
+    "posteam": "BUF",
+    "defteam": "DEN",
+    "qtr": 2,
+    "ydstogo": 4.0,
+    "yardline_100": 59.0,
+    "desc": "(:21) 39-T.Doman punts 37 yards to DEN 22, Center-69-R.Ferguson, fair catch by 19-M.Mims. PENALTY on DEN-94-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 2171,
+      "next_down": null,
+      "next_play_type": "no_play",
+      "next_desc": "Timeout #2 by DEN at 00:21."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_BUF_DEN",
+    "play_id": 2881,
+    "week": 16,
+    "posteam": "DEN",
+    "defteam": "BUF",
+    "qtr": 3,
+    "ydstogo": 2.0,
+    "yardline_100": 21.0,
+    "desc": "(3:42) (Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2905,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(3:21) 3-W.Lutz 44 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_CAR_PIT",
+    "play_id": 236,
+    "week": 16,
+    "posteam": "CAR",
+    "defteam": "PIT",
+    "qtr": 1,
+    "ydstogo": 1.0,
+    "yardline_100": 9.0,
+    "desc": "(11:59) 73-S.Forsythe reported in as eligible. 9-B.Young pass incomplete short right to 30-C.Hubbard [90-T.Watt]. PENALTY on PIT-35-J.Dean, Defensive Holding, 5 yards, enforced at PIT 9 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 273,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(11:53) 30-C.Hubbard up the middle to PIT 3 for 1 yard (90-T.Watt). FUMBLES (90-T.Watt), touched at PIT 3, RECOVERED by PIT-56-A.Highsmith at PIT 3."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_CAR_PIT",
+    "play_id": 2433,
+    "week": 16,
+    "posteam": "CAR",
+    "defteam": "PIT",
+    "qtr": 3,
+    "ydstogo": 9.0,
+    "yardline_100": 38.0,
+    "desc": "(11:42) (Shotgun) Penalty on CAR, Delay of Game, declined.",
+    "penalty": false,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2457,
+      "next_down": 4,
+      "next_ydstogo": 9.0,
+      "next_play_type": "punt",
+      "next_desc": "(11:42) 6-S.Martin punts 38 yards to end zone, Center-44-J.Jansen, Touchback."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_CAR_PIT",
+    "play_id": 4318,
+    "week": 16,
+    "posteam": "CAR",
+    "defteam": "PIT",
+    "qtr": 4,
+    "ydstogo": 4.0,
+    "yardline_100": 49.0,
+    "desc": "(2:29) (Punt formation) PENALTY on PIT-28-R.Spears-Jennings, Neutral Zone Infraction, 5 yards, enforced at PIT 49 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 4342,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(2:29) 30-C.Hubbard left end to PIT 47 for -3 yards (6-P.Queen)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_CAR_PIT",
+    "play_id": 4417,
+    "week": 16,
+    "posteam": "CAR",
+    "defteam": "PIT",
+    "qtr": 4,
+    "ydstogo": 6.0,
+    "yardline_100": 40.0,
+    "desc": "(:31) (Run formation) PENALTY on CAR, Delay of Game, 5 yards, enforced at PIT 40 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 4441,
+      "next_down": 4,
+      "next_ydstogo": 11.0,
+      "next_play_type": "punt",
+      "next_desc": "(:31) 6-S.Martin punts 30 yards to PIT 15, Center-44-J.Jansen, fair catch by 84-M.Hurleman."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_CIN_IND",
+    "play_id": 2745,
+    "week": 16,
+    "posteam": "CIN",
+    "defteam": "IND",
+    "qtr": 3,
+    "ydstogo": 2.0,
+    "yardline_100": 51.0,
+    "desc": "(6:22) (Shotgun) PENALTY on CIN, Delay of Game, 5 yards, enforced at CIN 49 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2783,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "punt",
+      "next_desc": "(6:11) 8-R.Rehkow punts 41 yards to IND 15, Center-46-W.Wagner, fair catch by 6-A.Gould."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_GB_CHI",
+    "play_id": 615,
+    "week": 16,
+    "posteam": "CHI",
+    "defteam": "GB",
+    "qtr": 1,
+    "ydstogo": 11.0,
+    "yardline_100": 59.0,
+    "desc": "(7:03) 19-T.Taylor punts 45 yards to GB 14, Center-46-S.Daly, out of bounds. PENALTY on GB-31-N.Niemann, Roughing the Kicker, 15 yards, enforced at CHI 41 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 645,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(6:57) (Shotgun) 4-D.Swift right guard to GB 41 for 3 yards (51-D.Dennis-Sutton; 33-E.Williams)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_GB_CHI",
+    "play_id": 2671,
+    "week": 16,
+    "posteam": "CHI",
+    "defteam": "GB",
+    "qtr": 3,
+    "ydstogo": 5.0,
+    "yardline_100": 8.0,
+    "desc": "(6:58) 8-C.Santos 26 yard field goal is GOOD, NULLIFIED by Penalty, Center-46-S.Daly, Holder-19-T.Taylor. PENALTY on GB-33-E.Williams, Defensive Offside, 4 yards, enforced at GB 8 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2703,
+      "next_down": 4,
+      "next_ydstogo": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(6:55) 25-K.Monangai left guard to GB 3 for 1 yard (57-B.Cox; 1-M.Parsons)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LAC_MIA",
+    "play_id": 391,
+    "week": 16,
+    "posteam": "LAC",
+    "defteam": "MIA",
+    "qtr": 1,
+    "ydstogo": 2.0,
+    "yardline_100": 3.0,
+    "desc": "(7:44) (Shotgun) 10-J.Herbert pass short middle to 1-Q.Johnston for 3 yards, TOUCHDOWN NULLIFIED by Penalty. PENALTY on LAC, Illegal Formation, 5 yards, enforced at MIA 3 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 428,
+      "next_down": 4,
+      "next_ydstogo": 7.0,
+      "next_play_type": "field_goal",
+      "next_desc": "(7:41) 11-C.Dicker 26 yard field goal is GOOD, Center-47-J.Harris, Holder-16-J.Scott."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LAC_MIA",
+    "play_id": 3980,
+    "week": 16,
+    "posteam": "LAC",
+    "defteam": "MIA",
+    "qtr": 4,
+    "ydstogo": 1.0,
+    "yardline_100": 7.0,
+    "desc": "(1:38) (Run formation) PENALTY on LAC, Delay of Game, 5 yards, enforced at MIA 7 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 3992,
+      "next_down": null,
+      "next_play_type": "no_play",
+      "next_desc": "Timeout #3 by MIA at 01:38."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LAC_MIA",
+    "play_id": 4131,
+    "week": 16,
+    "posteam": "MIA",
+    "defteam": "LAC",
+    "qtr": 4,
+    "ydstogo": 4.0,
+    "yardline_100": 65.0,
+    "desc": "(:44) (No Huddle, Shotgun) 2-M.Willis pass incomplete short left to 18-C.Bell (20-C.Hart). PENALTY on LAC-20-C.Hart, Defensive Pass Interference, 5 yards, enforced at MIA 35 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 4165,
+      "next_down": 1.0,
+      "next_play_type": "pass",
+      "next_desc": "(:41) (Shotgun) 2-M.Willis pass incomplete deep middle to 21-K.Coleman [90-A.Mesidor]."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LA_SEA",
+    "play_id": 136,
+    "week": 16,
+    "posteam": "LA",
+    "defteam": "SEA",
+    "qtr": 1,
+    "ydstogo": 1.0,
+    "yardline_100": 62.0,
+    "desc": "(13:32) (Punt formation) PENALTY on SEA, Defensive Too Many Men on Field, 5 yards, enforced at LA 38 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 160,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(13:32) 24-B.Corum right guard to LA 47 for 4 yards (94-M.Morris)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LA_SEA",
+    "play_id": 647,
+    "week": 16,
+    "posteam": "SEA",
+    "defteam": "LA",
+    "qtr": 1,
+    "ydstogo": 4.0,
+    "yardline_100": 41.0,
+    "desc": "(3:05) (Shotgun) PENALTY on LA-95-M.Garrett, Neutral Zone Infraction, 5 yards, enforced at LA 41 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": false,
+    "replayed_details": {
+      "next_play_id": 671,
+      "next_down": 1.0,
+      "next_play_type": "run",
+      "next_desc": "(2:48) 25-J.Mixon up the middle to LA 38 for -2 yards (91-K.Turner)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_LA_SEA",
+    "play_id": 3119,
+    "week": 16,
+    "posteam": "LA",
+    "defteam": "SEA",
+    "qtr": 4,
+    "ydstogo": 4.0,
+    "yardline_100": 56.0,
+    "desc": "(10:56) (Punt formation) PENALTY on LA-56-S.Dolac, False Start, 5 yards, enforced at LA 44 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3143,
+      "next_down": 4,
+      "next_ydstogo": 9.0,
+      "next_play_type": "punt",
+      "next_desc": "(10:56) 38-B.Baringer punts 42 yards to SEA 19, Center-49-J.Cardona, fair catch by 22-R.Shaheed."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_TB_ATL",
+    "play_id": 2960,
+    "week": 16,
+    "posteam": "TB",
+    "defteam": "ATL",
+    "qtr": 4,
+    "ydstogo": 22.0,
+    "yardline_100": 74.0,
+    "desc": "(14:50) 9-R.Dixon punts 29 yards to ATL 45, Center-86-E.Deckers, out of bounds. Penalty on TB-38-K.Knowles, Player Out of Bounds on Kick, offsetting, enforced at TB 26 - No Play. Penalty on ATL-28-M.Ford, Illegal Block Above the Waist, offsetting.",
+    "penalty": false,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 2990,
+      "next_down": 4,
+      "next_ydstogo": 22.0,
+      "next_play_type": "punt",
+      "next_desc": "(14:40) 9-R.Dixon punts 38 yards to ATL 36, Center-86-E.Deckers. 17-Z.Branch pushed ob at ATL 46 for 10 yards (84-B.Sharp)."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
+    "game_id": "2026_16_WAS_MIN",
+    "play_id": 3021,
+    "week": 16,
+    "posteam": "MIN",
+    "defteam": "WAS",
+    "qtr": 4,
+    "ydstogo": 4.0,
+    "yardline_100": 74.0,
+    "desc": "(12:21) (Punt formation) ** Injury Update: WAS-35-P.Butler has returned to the game. PENALTY on MIN-41-J.Golday, False Start, 5 yards, enforced at MIN 26 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3045,
+      "next_down": 4,
+      "next_ydstogo": 9.0,
+      "next_play_type": "punt",
+      "next_desc": "(12:21) 19-B.Thorson punts 63 yards to WAS 16, Center-42-A.DePaola. 88-N.DeGennaro to WAS 23 for 7 yards (5-Z.Vaughn; 85-B.Yurosek). PENALTY on WAS-86-J.Bradley, Illegal Block Above the Waist, 10 yards, enforced at WAS 23."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
   }
 ]

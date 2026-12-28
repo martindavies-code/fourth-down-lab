@@ -19,21 +19,21 @@
     15,
     16
   ],
-  "data_as_of": "2026-12-25 15:24 UTC",
+  "data_as_of": "2026-12-28 02:29 UTC",
   "model_version": "sportsdataverse-nfl-0.2.0 (nfl4th port)",
   "source": "nflverse play_by_play_2026.parquet",
   "licence_data": "CC-BY 4.0 (nflverse)",
   "licence_model": "MIT (nfl4th / Ben Baldwin, sportsdataverse / Saiem Gilani)",
   "counts": {
-    "total_fourth_down_rows": 3460,
-    "cancelled_snaps": 242,
-    "cancelled_replayed": 183,
-    "cancelled_not_replayed": 59,
-    "executed_snaps": 3216,
+    "total_fourth_down_rows": 3666,
+    "cancelled_snaps": 259,
+    "cancelled_replayed": 192,
+    "cancelled_not_replayed": 67,
+    "executed_snaps": 3405,
     "excluded_snaps": 2,
-    "decisions_scored": 3216,
+    "decisions_scored": 3405,
     "teams": 32,
-    "games": 225
+    "games": 238
   },
   "excluded_snaps": [
     {
@@ -60,23 +60,23 @@
     }
   ],
   "made_fgs_negative_wpa_audit": {
-    "count": 266,
+    "count": 286,
     "sample_play_ids": [
-      4297,
-      2270,
-      1164,
-      3712,
-      210,
-      637,
-      1324,
-      2728,
-      1889,
-      776,
-      1007,
-      3599,
-      2170,
-      560,
-      334
+      4150,
+      4191,
+      2905,
+      2054,
+      581,
+      357,
+      2861,
+      966,
+      3804,
+      428,
+      2171,
+      1133,
+      341,
+      3733,
+      2709
     ],
     "verdict": "faithful_state_transition",
     "explanation": "Audited raw play-by-play transitions confirm negative realised WPA on made field goals reflects faithful state transitions in the nflverse post-play win probability model (possession change and surrendered touchdown equity), not a perspective or join artefact."
