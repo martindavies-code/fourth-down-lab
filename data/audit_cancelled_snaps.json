@@ -5208,6 +5208,27 @@
     "status_label": "Not executed (penalty or cancelled snap)"
   },
   {
+    "game_id": "2026_16_JAX_DAL",
+    "play_id": 3757,
+    "week": 16,
+    "posteam": "DAL",
+    "defteam": "JAX",
+    "qtr": 4,
+    "ydstogo": 1.0,
+    "yardline_100": 77.0,
+    "desc": "(10:23) (Run formation) 77-B.Jones reported in as eligible. PENALTY on DAL-78-T.Steele, False Start, 5 yards, enforced at DAL 23 - No Play.",
+    "penalty": true,
+    "replayed_on_fourth_down": true,
+    "replayed_details": {
+      "next_play_id": 3783,
+      "next_down": 4,
+      "next_ydstogo": 6.0,
+      "next_play_type": "punt",
+      "next_desc": "(10:22) 5-B.Anger punts 54 yards to JAX 28, Center-44-T.Sieg. 20-A.Abdullah ran ob at JAX 28 for no gain."
+    },
+    "status_label": "Not executed (penalty or cancelled snap)"
+  },
+  {
     "game_id": "2026_16_LAC_MIA",
     "play_id": 391,
     "week": 16,
