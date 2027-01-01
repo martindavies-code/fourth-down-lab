@@ -363,7 +363,7 @@
     "qtr": 2,
     "ydstogo": 2.0,
     "yardline_100": 56.0,
-    "desc": "(3:21) (Run formation) 79-L.Borom reported in as eligible. PENALTY on DET, Delay of Game, 5 yards, enforced at DET 44 - No Play.",
+    "desc": "(3:26) (Run formation) 79-L.Borom reported in as eligible. PENALTY on DET, Delay of Game, 5 yards, enforced at DET 44 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": true,
     "replayed_details": {
@@ -426,7 +426,7 @@
     "qtr": 3,
     "ydstogo": 1.0,
     "yardline_100": 33.0,
-    "desc": "(5:46) 6-B.Mayfield pass short right to 1-K.Gainwell pushed ob at CIN 28 for 5 yards (0-D.Turner). PENALTY on CIN-93-J.Allen, Defensive Offside, 5 yards, enforced at CIN 33 - No Play.",
+    "desc": "(5:46) 6-B.Mayfield pass short right to 1-K.Gainwell pushed ob at CIN 29 for 4 yards (0-D.Turner). PENALTY on CIN-93-J.Allen, Defensive Offside, 5 yards, enforced at CIN 33 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": false,
     "replayed_details": {
@@ -488,7 +488,7 @@
     "qtr": 1,
     "ydstogo": 5.0,
     "yardline_100": 40.0,
-    "desc": "(5:04) (Field Goal formation) PENALTY on CIN-66-D.Risner, False Start, 5 yards, enforced at HOU 40 - No Play.",
+    "desc": "(5:01) (Field Goal formation) PENALTY on CIN-66-D.Risner, False Start, 5 yards, enforced at HOU 40 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": true,
     "replayed_details": {
@@ -530,7 +530,7 @@
     "qtr": 1,
     "ydstogo": 1.0,
     "yardline_100": 27.0,
-    "desc": "(7:29) (Run formation) PENALTY on CLE-71-T.Howard, False Start, 5 yards, enforced at TB 27 - No Play.",
+    "desc": "(7:28) (Run formation) PENALTY on CLE-71-T.Howard, False Start, 5 yards, enforced at TB 27 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": true,
     "replayed_details": {
@@ -551,7 +551,7 @@
     "qtr": 2,
     "ydstogo": 19.0,
     "yardline_100": 21.0,
-    "desc": "(14:18) (Field Goal formation) PENALTY on TB-94-C.Kancey, Encroachment, 5 yards, enforced at TB 21 - No Play.",
+    "desc": "(14:16) (Field Goal formation) PENALTY on TB-94-C.Kancey, Encroachment, 5 yards, enforced at TB 21 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": true,
     "replayed_details": {
@@ -1524,7 +1524,7 @@
     "qtr": 3,
     "ydstogo": 8.0,
     "yardline_100": 35.0,
-    "desc": "(2:53) 5-J.Myers 53 yard field goal is No Good, Wide Right, Center-41-C.Stoll, Holder-4-M.Dickson. PENALTY on LAC-45-T.Tuipulotu, Leverage, 15 yards, enforced at LAC 35 - No Play.",
+    "desc": "(2:54) 5-J.Myers 53 yard field goal is No Good, Wide Right, Center-41-C.Stoll, Holder-4-M.Dickson. PENALTY on LAC-45-T.Tuipulotu, Leverage, 15 yards, enforced at LAC 35 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": false,
     "replayed_details": {
@@ -1677,7 +1677,7 @@
       "next_play_id": 3945,
       "next_down": 1.0,
       "next_play_type": "run",
-      "next_desc": "(3:21) 23-R.Johnson left guard to NYJ 22 for 2 yards (91-J.Briggs)."
+      "next_desc": "(3:22) 23-R.Johnson left guard to NYJ 22 for 2 yards (91-J.Briggs)."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
   },
@@ -3370,7 +3370,7 @@
     "qtr": 1,
     "ydstogo": 6.0,
     "yardline_100": 45.0,
-    "desc": "(1:07) (Shotgun) PENALTY on BUF-91-E.Oliver, Neutral Zone Infraction, 5 yards, enforced at BUF 45 - No Play.",
+    "desc": "(1:07) (No Huddle, Shotgun) PENALTY on BUF-91-E.Oliver, Neutral Zone Infraction, 5 yards, enforced at BUF 45 - No Play.",
     "penalty": true,
     "replayed_on_fourth_down": true,
     "replayed_details": {
@@ -4789,7 +4789,7 @@
       "next_down": 4,
       "next_ydstogo": 16.0,
       "next_play_type": "no_play",
-      "next_desc": "(12:53) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain. Penalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play. Penalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting."
+      "next_desc": "(12:55) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain. Penalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play. Penalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting."
     },
     "status_label": "Not executed (penalty or cancelled snap)"
   },
@@ -4802,7 +4802,7 @@
     "qtr": 2,
     "ydstogo": 16.0,
     "yardline_100": 71.0,
-    "desc": "(12:53) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain. Penalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play. Penalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting.",
+    "desc": "(12:55) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain. Penalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play. Penalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting.",
     "penalty": false,
     "replayed_on_fourth_down": true,
     "replayed_details": {

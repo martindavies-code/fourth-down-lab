@@ -9,7 +9,7 @@
     "adherence_pct": 81.8,
     "adherence_display": "36 / 44 (81.8%)",
     "punted_on_clear_go": 0,
-    "total_wp_lost_pp": 32.4,
+    "total_wp_lost_pp": 32.3,
     "low_sample_warning": false
   },
   {
@@ -286,6 +286,19 @@
     "low_sample_warning": false
   },
   {
+    "team": "BAL",
+    "total_executed": 119,
+    "genuine_count": 102,
+    "toss_up_count": 39,
+    "non_toss_up_genuine": 63,
+    "adherent_count": 38,
+    "adherence_pct": 60.3,
+    "adherence_display": "38 / 63 (60.3%)",
+    "punted_on_clear_go": 5,
+    "total_wp_lost_pp": 80.1,
+    "low_sample_warning": false
+  },
+  {
     "team": "HOU",
     "total_executed": 117,
     "genuine_count": 101,
@@ -309,19 +322,6 @@
     "adherence_display": "30 / 50 (60.0%)",
     "punted_on_clear_go": 2,
     "total_wp_lost_pp": 56.3,
-    "low_sample_warning": false
-  },
-  {
-    "team": "BAL",
-    "total_executed": 113,
-    "genuine_count": 98,
-    "toss_up_count": 38,
-    "non_toss_up_genuine": 60,
-    "adherent_count": 36,
-    "adherence_pct": 60.0,
-    "adherence_display": "36 / 60 (60.0%)",
-    "punted_on_clear_go": 5,
-    "total_wp_lost_pp": 71.5,
     "low_sample_warning": false
   },
   {
@@ -377,19 +377,6 @@
     "low_sample_warning": false
   },
   {
-    "team": "CIN",
-    "total_executed": 86,
-    "genuine_count": 77,
-    "toss_up_count": 40,
-    "non_toss_up_genuine": 37,
-    "adherent_count": 20,
-    "adherence_pct": 54.1,
-    "adherence_display": "20 / 37 (54.1%)",
-    "punted_on_clear_go": 4,
-    "total_wp_lost_pp": 54.5,
-    "low_sample_warning": false
-  },
-  {
     "team": "DEN",
     "total_executed": 111,
     "genuine_count": 99,
@@ -400,6 +387,19 @@
     "adherence_display": "36 / 68 (52.9%)",
     "punted_on_clear_go": 5,
     "total_wp_lost_pp": 97.7,
+    "low_sample_warning": false
+  },
+  {
+    "team": "CIN",
+    "total_executed": 93,
+    "genuine_count": 84,
+    "toss_up_count": 43,
+    "non_toss_up_genuine": 41,
+    "adherent_count": 21,
+    "adherence_pct": 51.2,
+    "adherence_display": "21 / 41 (51.2%)",
+    "punted_on_clear_go": 4,
+    "total_wp_lost_pp": 63.6,
     "low_sample_warning": false
   },
   {
